@@ -3,13 +3,13 @@
   <channel>
     <title>FocusGuard</title>
     <item>
-      <title>FocusGuard 0.9.0</title>
-      <pubDate>Sat, 05 Dec 2026 19:38:30 +0000</pubDate>
-      <sparkle:version>124</sparkle:version>
-      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <title>FocusGuard 0.9.1</title>
+      <pubDate>Sat, 05 Dec 2026 19:41:28 +0000</pubDate>
+      <sparkle:version>125</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/ItsX12/FocusGuard-releases/releases/tag/v0.9.0</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/ItsX12/FocusGuard-releases/releases/download/v0.9.0/FocusGuard-0.9.0.zip" sparkle:edSignature="gF3Ffcc0Ag0FRu6vINlrqVwij1Bln7qNkxOS9AKC7bNE4a2ABTVame2HFqPfOjXpHjMlOChWnq7OLNkcECMrAA==" length="6124025" type="application/octet-stream"/>
+      <sparkle:releaseNotesLink>https://github.com/ItsX12/FocusGuard-releases/releases/tag/v0.9.1</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/ItsX12/FocusGuard-releases/releases/download/v0.9.1/FocusGuard-0.9.1.zip" sparkle:edSignature="aMFgLNVp8UE6BJu0SP3HY7xalyKm6qBu2t42qLvgAWsTiiJbrnDEcZg/AFGoIfLOYx4eEADTIjMzQ0ih/G9tBw==" length="6124020" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
